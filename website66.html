@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivdatta Stone Crusher & Infrastructure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1541888946425-d81bb19480c5?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+        /* Modal & Lightbox Styles */
+        .overlay { display: none; position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,0.85); align-items: center; justify-content: center; backdrop-filter: blur(5px); }
+        .overlay.active { display: flex; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+
+    <div id="successModal" class="overlay p-4" onclick="closeModal('successModal')">
+        <div class="bg-white rounded-2xl p-8 max-w-sm w-full text-center shadow-2xl" onclick="event.stopPropagation()">
+            <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <i class="fas fa-check-circle text-4xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-2">Request Sent!</h3>
+            <p class="text-gray-600 mb-6">Mr. Tanaji Landage will contact you shortly to confirm your requirements in Sangli.</p>
+            <button onclick="closeModal('successModal')" class="w-full bg-blue-600 text-white py-3 rounded-lg font-bold hover:bg-blue-700 transition">Understood</button>
+        </div>
+    </div>
+
+    <div id="lightbox" class="overlay p-4" onclick="closeModal('lightbox')">
+        <div class="relative max-w-5xl w-full" onclick="event.stopPropagation()">
+            <button onclick="closeModal('lightbox')" class="absolute -top-12 right-0 text-white text-3xl hover:text-blue-400">&times;</button>
+            <img id="lightboxImg" src="" class="w-full h-auto rounded-lg shadow-2xl">
+            <p id="lightboxCaption" class="text-white text-center mt-4 text-xl font-medium"></p>
+        </div>
+    </div>
+
+    <nav class="fixed w-full z-50 top-0 bg-slate-900/95 text-white shadow-2xl">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center h-20">
+            <div class="flex flex-col">
+                <span class="text-xl font-black tracking-tighter uppercase text-blue-400">Shivdatta</span>
+                <span class="text-xs font-light tracking-widest uppercase text-slate-400">Stone Crusher</span>
+            </div>
+            <div class="hidden md:flex space-x-10 font-medium text-sm uppercase tracking-widest">
+                <a href="#home" class="hover:text-blue-400 transition">Home</a>
+                <a href="#products" class="hover:text-blue-400 transition">Products</a>
+                <a href="#order" class="hover:text-blue-400 transition">Order Online</a>
+                <a href="#gallery" class="hover:text-blue-400 transition">Gallery</a>
+                <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+            </div>
+            <a href="tel:9876543210" class="bg-blue-600 hover:bg-blue-500 px-6 py-2 rounded-md font-bold transition flex items-center">
+                <i class="fas fa-phone-alt mr-2"></i> 9876543210
+            </a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section h-screen flex items-center justify-center text-center text-white px-6">
+        <div class="max-w-4xl">
+            <h2 class="text-blue-400 font-bold tracking-widest uppercase mb-4">Building Strong Foundations</h2>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">Shivdatta Stone Crusher & Infrastructure</h1>
+            <p class="text-lg md:text-xl text-gray-300 font-light">Premium Construction Materials in Sangli, Manerajuri.</p>
+        </div>
+    </section>
+
+    <section id="products" class="py-24 max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-12 text-center">Our Materials</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
+                <img src="c:\Users\saniy\Downloads\WhatsApp Image 2026-04-21 at 12.24.29 AM.jpeg">
+                <div class="p-4"><h3 class="font-bold">6mm Stone</h3></div>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
+                <img src="c:\Users\saniy\Downloads\WhatsApp Image 2026-04-21 at 12.24.30 AM.jpeg">
+                <div class="p-4"><h3 class="font-bold">12mm Stone</h3></div>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
+                <img src="c:\Users\saniy\Downloads\WhatsApp Image 2026-04-21 at 12.24.30 AM (2).jpeg">
+                <div class="p-4"><h3 class="font-bold">20mm Stone</h3></div>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
+                <img src="c:\Users\saniy\Downloads\WhatsApp Image 2026-04-21 at 12.24.30 AM (1).jpeg">
+                <div class="p-4"><h3 class="font-bold">M-Sand</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4 uppercase text-blue-400">Operations & Machinery</h2>
+            <p class="text-slate-500 mb-12 italic">Click images to enlarge</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="cursor-zoom-in" onclick="openLightbox('https://images.unsplash.com/photo-1535732759880-bbd5c7265e3f?q=80&w=1200', 'Heavy Duty Crusher Unit')">
+                    <img src="c:\Users\saniy\Downloads\WhatsApp Image 2026-04-21 at 12.55.56 AM (1).jpeg">
+                    <p class="mt-4 font-bold">Cone Crusher</p>
+                </div>
+                <div class="cursor-zoom-in" onclick="openLightbox('https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1200', 'Precision Screening Process')">
+                    <img src="c:\Users\saniy\Downloads\WhatsApp Image 2026-04-21 at 12.55.56 AM (2).jpeg">
+                    <p class="mt-4 font-bold">Raw stone feeding into crusher</p>
+                </div>
+                <div class="cursor-zoom-in" onclick="openLightbox('https://images.unsplash.com/photo-1579309401359-573e04313481?q=80&w=1200', 'Material Logistics Fleet')">
+                    <img src="c:\Users\saniy\Downloads\WhatsApp Image 2026-04-21 at 1.00.48 AM.jpeg">
+                    <p class="mt-4 font-bold">Full stone crusher plant setup</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="py-24 bg-blue-50">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-white p-10 rounded-2xl shadow-2xl border-t-8 border-blue-600">
+                <h2 class="text-3xl font-bold text-center mb-8">Purchase Online</h2>
+                <form class="space-y-6" onsubmit="event.preventDefault(); openModal('successModal');">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <select class="w-full p-4 bg-gray-50 border rounded-lg"><option>6mm Crushed Stone</option></select>
+                        <input type="number" placeholder="Quantity (Brass)" class="w-full p-4 bg-gray-50 border rounded-lg">
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white py-4 rounded-lg font-bold text-lg hover:bg-blue-700 transition">PLACE ORDER NOW</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-slate-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h3 class="text-2xl font-bold text-blue-400 mb-2 uppercase">Shivdatta Infrastructure</h3>
+            <p class="text-xl mb-4">Owner: Mr. Tanaji Landage</p>
+            <p class="text-lg">Sangli, Manerajuri, Maharashtra 416408</p>
+            <p class="text-2xl font-bold mt-4 text-blue-400">9876543210</p>
+        </div>
+    </footer>
+
+    <script>
+        // Modal functions
+        function openModal(id) { document.getElementById(id).classList.add('active'); }
+        function closeModal(id) { document.getElementById(id).classList.remove('active'); }
+
+        // Lightbox function
+        function openLightbox(src, caption) {
+            document.getElementById('lightboxImg').src = src;
+            document.getElementById('lightboxCaption').innerText = caption;
+            openModal('lightbox');
+        }
+    </script>
+</body>
+</html>
